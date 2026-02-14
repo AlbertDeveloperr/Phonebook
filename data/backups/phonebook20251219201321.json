@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Ivan Petrov",
+        "phone": "+7 (900) 123-45-67",
+        "email": "ivan@mail.ru",
+        "note": "Друг",
+        "created_at": "2025-01-01T10:00:00"
+    },
+    {
+        "id": 2,
+        "name": "Anna Smith",
+        "phone": "099-77-88",
+        "email": "anna.smith@gmail.com",
+        "note": "Работа",
+        "created_at": "2025-01-02T14:30:00"
+    },
+    {
+        "id": 3,
+        "name": "Aram Hakobyan",
+        "phone": "+374 93 11 22 33",
+        "email": "",
+        "note": "",
+        "created_at": "2025-01-03T09:15:00"
+    },
+    {
+        "id": 4,
+        "name": "Albert",
+        "phone": "374123123",
+        "email": "albert@mail.ru",
+        "note": "",
+        "created_at": "2025-12-19 20:11:54"
+    }
+]
